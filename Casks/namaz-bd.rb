@@ -10,9 +10,9 @@ cask "namaz-bd" do
   app "NamazBD.app"
 
   caveats <<~EOS
-    Namaz BD is not notarized. On first launch, right-click the app and
-    choose Open, or install with:
-      brew install --cask --no-quarantine namaz-bd
+    Namaz BD is not notarized. On first launch, right-click NamazBD.app in
+    Applications and choose Open (or allow it under
+    System Settings > Privacy & Security). It runs in the menu bar.
   EOS
 
   zap trash: "~/Library/Preferences/dev.jobayer.namazbd.plist"
