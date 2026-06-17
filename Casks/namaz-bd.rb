@@ -1,6 +1,6 @@
 cask "namaz-bd" do
-  version "0.1.0"
-  sha256 "9999be178da5ad023bd8780e8026fbbcab89418c9c005e55ecaaa317818b8fbc"
+  version "0.1.1"
+  sha256 "972e2112885132368ef0fef24b056addfbd2ee312109ba8b928a7edd3fa65eaa"
 
   url "https://github.com/jobayer977/homebrew-namaz-bd/releases/download/v#{version}/NamazBD-#{version}.zip"
   name "Namaz BD"
